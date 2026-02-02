@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "aws-diagram-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "awslabs.aws-diagram-mcp-server"
+      ],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "INFO"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "list_icons",
+        "generate_diagram",
+        "get_diagram_examples"
+      ]
+    }
+  }
+}
